@@ -15,3 +15,14 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# Local validation / demo / probe data
+.probe/
+.demo-store/
+.demo-store-q/
+.demo-store-crash/
+.demo-store-conc/
+*.db
+*.db-wal
+*.db-shm
+
